@@ -6,6 +6,6 @@ func main() {
 	const EUR_to_RUB = USD_to_RUB / USD_to_EUR
 	println("Курс валют:")
 	println("USD to EUR:", USD_to_EUR)
-	println("UDT to RUB:", USD_to_RUB)
-	println("EUR to RUB:,", EUR_to_RUB)
+	println("USD to RUB:", USD_to_RUB)
+	println("EUR to RUB:", EUR_to_RUB)
 }
