@@ -1,3 +1,17 @@
+Dog
+Cat
+Horse
+Cow
+Pig
+Sheep
+Duck
+Dog
+Cat
+Horse
+Cow
+Pig
+Sheep
+Duck
 Cow
 Pig
 Sheep
