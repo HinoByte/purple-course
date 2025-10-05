@@ -1,0 +1,4 @@
+Cow
+Pig
+Sheep
+Duck
